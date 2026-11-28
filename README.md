@@ -12,13 +12,8 @@ TypeScript, React 19, Vite, TanStack Query, Tailwind CSS, Recharts.
 
 ## Run locally
 
-The cash forecast is computed from the organizer-provided bank statement, which is not committed. Place it at:
+The cash forecast is computed in the browser from the organizer-provided sample bank statement in [data/](data/pizzeria-amalfi-bank-statement-2025-v6.csv).
 
-```
-data/pizzeria-amalfi-bank-statement-2025-v6.csv
-```
-
-Then:
 
 ```sh
 npm install
@@ -35,4 +30,4 @@ npm run build    # static site in dist/
 
 ## Deploy
 
-It's a static site. On Vercel or Netlify use build command `npm run build` and output directory `dist`. `vercel.json` sends every route to `index.html` so deep links work. The statement CSV must be available at build time (see above).
+It's a static site. On Vercel or Netlify use build command `npm run build` and output directory `dist`. `vercel.json` sends every route to `index.html` so deep links work.

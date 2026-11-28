@@ -3,7 +3,7 @@ import tailwindcss from "@tailwindcss/vite";
 import { defineConfig } from "vite";
 import { fileURLToPath } from "node:url";
 
-// Sample bank statement for the in-browser mock: ./data (gitignored, organizer-provided file).
+// Sample bank statement for the in-browser mock: ./data (organizer-provided challenge data).
 const SAMPLES = process.env.SAMPLES_DIR ?? fileURLToPath(new URL("./data", import.meta.url));
 
 export default defineConfig({

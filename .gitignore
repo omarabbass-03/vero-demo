@@ -23,5 +23,3 @@ dist-ssr
 *.sln
 *.sw?
 
-# Organizer-provided sample data, not for git
-data/
