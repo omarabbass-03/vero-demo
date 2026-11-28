@@ -2,9 +2,11 @@
 
 Vero helps small business owners forecast 13 weeks of cash flow and check unexpected bills against their agreements before deciding what to pay.
 
-This repo is the owner interface on its own. Everything runs in the browser against demo data: there is no backend, and the demo state resets when you reload the page. The full system (FastAPI backend, AI service, OpenShift deployment) lives in [hold-my-laptop/autonomous-cfo](https://github.com/hold-my-laptop/autonomous-cfo).
+**Live demo:** [vero-cfo.vercel.app](https://vero-cfo.vercel.app/)
 
-Built for the Collabothon 2026 Autonomous CFO challenge.
+Built as a team for the Collabothon 2026 Autonomous CFO challenge. The original project, with the FastAPI backend, the AI service and the OpenShift deployment, is [hold-my-laptop/autonomous-cfo](https://github.com/hold-my-laptop/autonomous-cfo).
+
+This repo contains only the part I worked on: the frontend (the owner interface). Here it runs on its own in the browser against demo data. There is no backend, and the demo resets when you reload the page.
 
 ## Stack
 
@@ -13,7 +15,6 @@ TypeScript, React 19, Vite, TanStack Query, Tailwind CSS, Recharts.
 ## Run locally
 
 The cash forecast is computed in the browser from the organizer-provided sample bank statement in [data/](data/pizzeria-amalfi-bank-statement-2025-v6.csv).
-
 
 ```sh
 npm install
